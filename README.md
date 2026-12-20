@@ -8,6 +8,8 @@
 
 A computational research project exploring how reinforcement learning agents can learn to direct visual attention when part of the visual field is masked. The project connects active perception, sequential decision-making and computational neuroscience, and is motivated by the longer-term Artificial Occipital Lobe (AOL) research concept.
 
+Motivated by **homonymous hemianopia**, a visual condition involving loss of the same half of the visual field in both eyes, this project investigates how reinforcement learning can support the development of compensatory saccadic scanning strategies in simulated environments.
+
 The experiments use synthetic environments and MNIST images; they do not model individual patients or establish clinical efficacy.
 
 **Technology stack:** Python · PyTorch · Torchvision · Gymnasium · NumPy · Matplotlib
